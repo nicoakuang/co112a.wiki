@@ -186,5 +186,5 @@ __global__ void optimizedKernel(int *input, int *output, int size) {
 
 ### Reading Materials Parallel Programming with GPUs
 - [Understanding Parallelism in GPU Computing](https://medium.com/@rakeshrajpurohit/understanding-cuda-for-gpu-computing-330fa792ca1c)
-- [Implementing Parallel Algorithms using CUDA](https://www.sciencedirect.com/topics/computer-science/kernel-invocation
+- [Implementing Parallel Algorithms using CUDA](https://www.sciencedirect.com/topics/computer-science/kernel-invocation)
 
