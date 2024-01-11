@@ -35,6 +35,16 @@ GPUs play a crucial role in training and running machine learning and AI models.
 4. Cryptocurrency Mining:
 GPUs are used in cryptocurrency mining due to their parallel processing capabilities. They can efficiently perform the complex mathematical calculations required for mining various cryptocurrencies.
 
+~ In-school area implementation ~
+
+5. Video Processing:
+
+Video processing using GPUs involves leveraging the parallel computing capabilities of Graphics Processing Units to perform various tasks on video data. GPUs excel in parallelizing tasks, making them well-suited for video processing, where multiple operations need to be performed simultaneously on different pixels or frames.
+
+6. Image Processing:
+
+Image processing involves manipulating or altering images to enhance or extract information from them. This field covers a broad range of techniques and methods aimed at improving the quality of images, extracting useful features, or preparing images for analysis.
+
 ## Chapter two, CUDA Programming Fundamentals
 #### Basic CUDA syntax and concepts.
 
